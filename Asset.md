@@ -86,3 +86,6 @@ https://www.isc2.org/certifications/cissp/cissp-student-glossary
 
 1. ISC2. [*CISSP Glossary – Student Guide.*](https://www.isc2.org/certifications/cissp/cissp-student-glossary)
 2. NIST CSRC. [*Glossary: asset.*](https://csrc.nist.gov/glossary/term/asset) 
+1. CHAT GPT [*CHAT GPT*](https://www.chatgpt.com)
+2. CLAUDE [*CLAUDE*](https://claude.ai) 
+
