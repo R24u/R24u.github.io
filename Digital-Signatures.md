@@ -1,53 +1,88 @@
-#  Digital-Signatures
+# Asset
 
-### องค์ประกอบและการทำงานโดยย่อ
+## 1. Keyword ที่เลือก
 
-องค์ประกอบหลัก ได้แก่ ข้อมูลหรือข้อความ (Message), ฟังก์ชันแฮช (Hash-Function), กุญแจส่วนตัว (Private-Key) สำหรับสร้างลายมือชื่อ และกุญแจสาธารณะ (Public-Key) สำหรับตรวจสอบลายมือชื่อ โดยใบรับรองดิจิทัล (Digital-Certificate) อาจช่วยผูกกุญแจสาธารณะเข้ากับตัวตนของผู้ลงนาม
+| รายการ | รายละเอียด |
+|---|---|
+| **Keyword** | **Asset** |
+| ภาษาไทย | สินทรัพย์ / ทรัพย์สิน |
+| คำที่เกี่ยวข้อง | Information-Asset, Asset-Lifecycle, Data-Classification, Data-Custodian, Risk-Management, Threat, Vulnerability |
 
-## 1.  Keyword ที่เลือก
+---
 
-- **Keyword:** Digital-Signatures
-- **ภาษาไทย:** ลายมือชื่อดิจิทัล
-- **การใส่ยัติภังค์:** “Digital Signatures” มี 2 คำ จึงเขียนเป็น `Digital-Signatures` ตามรูปพหูพจน์ใน CISSP Glossary และตามรูปแบบที่กำหนดในโจทย์
+## 2. นิยามตาม CISSP Glossary
 
-## 2.  นิยามตาม CISSP Glossary
+**แหล่งที่มา:** ISC2, *CISSP Glossary – Student Guide*
+https://www.isc2.org/certifications/cissp/cissp-student-glossary
 
-- ISC2 อธิบายว่า Digital-Signatures ให้การยืนยันตัวตนของผู้ส่งและความถูกต้องสมบูรณ์ของข้อความที่ส่งมา ([ISC2 CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary))
+**นิยาม (ภาษาอังกฤษ):**
 
-> “Provide authentication of a sender and integrity of a sender's message”
-
-**สรุปเป็นภาษาไทย:** ลายมือชื่อดิจิทัลช่วยยืนยันตัวตนของผู้ส่ง (Authentication) และช่วยตรวจสอบว่าข้อความไม่ถูกแก้ไขหลังจากลงนาม (Integrity)
-
-## 3.  นิยามจากแหล่งอื่น
-
-- NIST อธิบายว่า Digital-Signature เป็นผลจากการแปลงข้อมูลด้วยกระบวนการเข้ารหัสลับ ซึ่งเมื่อนำไปใช้อย่างถูกต้อง จะช่วยตรวจสอบแหล่งที่มา ความถูกต้องสมบูรณ์ของข้อมูล และสนับสนุนการป้องกันการปฏิเสธความรับผิดของผู้ลงนาม ([NIST CSRC Glossary](https://csrc.nist.gov/glossary/term/digital_signature))
-
-> “The result of a cryptographic transformation of data that, when properly implemented, provides a mechanism for verifying origin authentication, data integrity, and signatory non-repudiation.”
+> "Anything of value that is owned by an organization"
 
 
+**ความหมายโดยสรุป (ภาษาไทย):**
 
-## 4.  คำแปลด้วย GenAI
+- สิ่งใดก็ตามที่มีคุณค่าและเป็นขององค์กร
+- ไม่จำกัดเฉพาะอุปกรณ์หรือเครื่องคอมพิวเตอร์ แต่รวมถึงข้อมูลและทรัพย์สินทางปัญญาด้วย
 
-**ข้อความที่นำมาแปล:** นิยาม Digital-Signature 
+---
 
-**Claude:**  
-- ผลลัพธ์ของการแปลงข้อมูลด้วยกระบวนการเข้ารหัสลับ ซึ่งเมื่อนำไปใช้อย่างถูกต้องจะให้บริการการพิสูจน์ต้นทาง ความถูกต้องสมบูรณ์ของข้อมูล และการห้ามปฏิเสธความรับผิดของผู้ลงนาม
+## 3. นิยามจากแหล่งอื่น
 
-**ChatGPT:**  
-- ผลลัพธ์จากการแปลงข้อมูลด้วยวิธีการเข้ารหัสลับ ซึ่งเมื่อนำไปใช้อย่างถูกต้อง จะช่วยยืนยันแหล่งที่มาของข้อมูล (Origin-Authentication) ตรวจสอบความครบถ้วนของข้อมูล (Data-Integrity) และสนับสนุนการป้องกันมิให้ผู้ลงนามปฏิเสธการลงนามภายหลัง (Non-Repudiation)
+### NIST CSRC Glossary
 
-**เปรียบเทียบ:** ทั้งสองคำแปลกล่าวถึงการยืนยันแหล่งที่มา ความครบถ้วนของข้อมูล และการป้องกันการปฏิเสธความรับผิด ส่วนฉบับ ChatGPT ใช้คำอธิบายภาษาไทยที่ตรงไปตรงมาสำหรับ Origin-Authentication และ Non-Repudiation
+- NIST อธิบายคำว่า Asset ไว้ในบริบทของ NIST SP 800-160 Vol. 2 Rev. 1 ว่า:
 
-**คำแปลที่เลือกใช้:** ใช้ฉบับ ChatGPT เพราะอธิบายความหมายของศัพท์เทคนิคแต่ละส่วนได้ชัดเจน
+> “An item of value to stakeholders. An asset may be tangible (e.g., a physical item such as hardware, firmware, computing platform, network device, or other technology component) or intangible (e.g., humans, data, information, software, capability, function, service, trademark, copyright, patent, intellectual property, image, or reputation). The value of an asset is determined by stakeholders in consideration of loss concerns across the entire system life cycle. Such concerns include but are not limited to business or mission concerns.”
 
-## 5.  ตัวอย่างในโลกความเป็นจริง
+**สรุปภาษาไทย:** สินทรัพย์คือสิ่งที่มีคุณค่าต่อผู้มีส่วนได้ส่วนเสีย อาจจับต้องได้ เช่น ฮาร์ดแวร์และอุปกรณ์เครือข่าย หรือจับต้องไม่ได้ เช่น บุคลากร ข้อมูล ซอฟต์แวร์ บริการ และชื่อเสียง มูลค่าพิจารณาจากความเสียหายที่อาจเกิดขึ้นตลอดวงจรชีวิตของระบบ รวมถึงผลกระทบต่อธุรกิจหรือภารกิจขององค์กร [NIST CSRC Glossary: asset](https://csrc.nist.gov/glossary/term/asset)
 
-- **การติดตั้งซอฟต์แวร์:** Windows ใช้ลายมือชื่อ Authenticode ช่วยตรวจสอบผู้เผยแพร่ซอฟต์แวร์และดูว่าไฟล์ถูกเปลี่ยนแปลงหลังลงนามหรือไม่ ([Microsoft Learn: Authenticode Digital Signatures](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode))
-- **งาน DevOps ในอนาคต:** ทีมพัฒนาสามารถลงลายมือชื่อให้ Container-Image ก่อนเผยแพร่ และให้ระบบตรวจสอบลายมือชื่อก่อนนำ Image ไปใช้งาน ([Sigstore: Verifying Signatures](https://docs.sigstore.dev/cosign/verifying/verify/))
+### ตัวอย่างประเภทของ Asset
 
-##  แหล่งอ้างอิง
+| ประเภท | ตัวอย่าง | จับต้องได้หรือไม่ |
+|---|---|---|
+| ข้อมูล | ฐานข้อมูลลูกค้า รูปถ่าย เอกสารสัญญา | ไม่ได้ |
+| ซอฟต์แวร์และบริการ | แอปพลิเคชัน ระบบคลาวด์ เว็บไซต์ | ไม่ได้ |
+| ฮาร์ดแวร์ | โน้ตบุ๊ก เซิร์ฟเวอร์ อุปกรณ์เครือข่าย | ได้ |
+| บุคลากรและความรู้ | ผู้ดูแลระบบ ทักษะของทีมงาน | บุคลากรจับต้องได้; ความรู้จับต้องไม่ได้ |
+| ทรัพย์สินทางปัญญาและชื่อเสียง | ซอร์สโค้ด เครื่องหมายการค้า ภาพลักษณ์แบรนด์ | ไม่ได้ |
 
-1. [ISC2 — CISSP Glossary: Student Guide](https://www.isc2.org/certifications/cissp/cissp-student-glossary)
-2. [NIST CSRC — Glossary: digital signature](https://csrc.nist.gov/glossary/term/digital_signature)
-3. [Microsoft Learn — Authenticode Digital Signatures](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode)
-4. [Sigstore — Verifying Signatures](https://docs.sigstore.dev/cosign/verifying/verify/)
+
+
+---
+
+## 4. คำแปลด้วย GenAI (อย่างน้อย 2 เครื่องมือ)
+
+
+
+### ผลการแปล
+
+| เครื่องมือ | คำแปลข้อความ A | คำแปลข้อความ B |
+|---|---|---|
+| **Claude** | สิ่งใดก็ตามที่มีคุณค่าและองค์กรเป็นเจ้าของ | สิ่งที่มีคุณค่าต่อผู้มีส่วนได้ส่วนเสีย อาจเป็นสิ่งที่จับต้องได้ (เช่น ฮาร์ดแวร์ อุปกรณ์เครือข่าย) หรือจับต้องไม่ได้ (เช่น ข้อมูล ซอฟต์แวร์ บริการ ชื่อเสียง ทรัพย์สินทางปัญญา) โดยมูลค่าของสินทรัพย์ถูกกำหนดโดยผู้มีส่วนได้ส่วนเสีย จากการพิจารณาความกังวลเรื่องความสูญเสียตลอดวงจรชีวิตของระบบ |
+| **ChatGPT** | สิ่งใดก็ตามที่มีมูลค่าและเป็นกรรมสิทธิ์ขององค์กร | สิ่งที่มีคุณค่าต่อผู้มีส่วนได้ส่วนเสีย แบ่งเป็นสินทรัพย์ที่จับต้องได้ เช่น อุปกรณ์และระบบคอมพิวเตอร์ และสินทรัพย์ที่จับต้องไม่ได้ เช่น บุคลากร ข้อมูล ซอฟต์แวร์ บริการ ทรัพย์สินทางปัญญา และชื่อเสียง โดยพิจารณามูลค่าจากความสูญเสียที่อาจเกิดขึ้นตลอดวงจรชีวิตของระบบ รวมถึงผลกระทบต่อธุรกิจและภารกิจขององค์กร |
+
+
+---
+
+## 5. ตัวอย่างในโลกความเป็นจริง
+
+### ชีวิตประจำวัน
+
+- **โทรศัพท์มือถือ:** ตัวเครื่องคือ Asset ที่จับต้องได้ แต่สิ่งที่มีค่ากว่าคือรูปภาพ แชท บัญชีธนาคาร และบัญชีโซเชียลที่อยู่ในเครื่อง ถ้าเครื่องหายเราเสียมากกว่าค่าเครื่อง จึงควรตั้งรหัสผ่าน เปิดฟีเจอร์ติดตามเครื่อง และสำรองข้อมูล
+- **อีเมลหลัก:** อีเมลใช้รีเซ็ตรหัสผ่านของบัญชีอื่นเกือบทั้งหมด ถ้าถูกยึดบัญชีนี้ บัญชีอื่นก็ตกอยู่ในอันตราย จึงเป็น Asset ที่ควรป้องกันเข้มกว่าบัญชีทั่วไป เช่น เปิดการยืนยันตัวตนสองขั้นตอน
+- **ข้อมูลส่วนบุคคล (เลขบัตรประชาชน ที่อยู่ เบอร์โทร):** เป็น Asset ที่ถูกนำไปสวมรอยหรือหลอกลวงได้ และในไทยยังอยู่ภายใต้กฎหมายคุ้มครองข้อมูลส่วนบุคคล (PDPA)
+
+### ชีวิตการทำงานในอนาคต
+
+- **ทำทะเบียนสินทรัพย์ (Asset-Inventory / Asset-Register):** บันทึกว่าองค์กรมีเซิร์ฟเวอร์ ซอฟต์แวร์ และข้อมูลอะไร ใครเป็นเจ้าของ และสำคัญระดับไหน มาตรฐาน ISO/IEC 27001:2022 มีข้อกำหนดให้ทำบัญชีรายการสินทรัพย์ข้อมูลและสินทรัพย์ที่เกี่ยวข้อง (Annex A ข้อ 5.9)
+- **กำหนดเจ้าของและผู้ดูแล (Data-Owner / Data-Custodian):** ฐานข้อมูลลูกค้าเป็น Asset สำคัญ ต้องมีผู้รับผิดชอบกำหนดระดับชั้นความลับ และผู้ดูแลที่คอยปกป้องในช่วงที่ข้อมูลอยู่ในความครอบครอง
+- **ประเมินความเสี่ยงและเลือกมาตรการ:** ต้องประเมินมูลค่า Asset ก่อน เพื่อไม่ให้ลงทุนกับมาตรการป้องกันที่แพงกว่าตัว Asset เอง (ใช้แนวคิดอย่าง Single-Loss-Expectancy ที่คำนวณความสูญเสียต่อ Asset)
+- **Asset ที่ถูกลืม (Shadow-IT):** เซิร์ฟเวอร์เก่าหรือระบบที่ทีมใดทีมหนึ่งตั้งขึ้นเองโดยไม่แจ้งใคร มักไม่ได้รับการอัปเดตแพตช์และกลายเป็นช่องทางโจมตี เพราะสิ่งที่องค์กรไม่รู้ว่ามี ย่อมไม่ได้รับการป้องกัน
+
+---
+
+## แหล่งอ้างอิง
+
+1. ISC2. *CISSP Glossary – Student Guide.* https://www.isc2.org/certifications/cissp/cissp-student-glossary
+2. NIST CSRC. *Glossary: asset.* https://csrc.nist.gov/glossary/term/asset (อ้างอิงเอกสารต้นทาง NIST SP 800-160 Vol. 2 Rev. 1 และ CNSSI 4009-2022)
