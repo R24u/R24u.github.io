@@ -84,5 +84,5 @@ https://www.isc2.org/certifications/cissp/cissp-student-glossary
 
 ## แหล่งอ้างอิง
 
-1. ISC2. *CISSP Glossary – Student Guide.* https://www.isc2.org/certifications/cissp/cissp-student-glossary
-2. NIST CSRC. *Glossary: asset.* https://csrc.nist.gov/glossary/term/asset (อ้างอิงเอกสารต้นทาง NIST SP 800-160 Vol. 2 Rev. 1 และ CNSSI 4009-2022)
+1. ISC2. [*CISSP Glossary – Student Guide.*](https://www.isc2.org/certifications/cissp/cissp-student-glossary)
+2. NIST CSRC. [*Glossary: asset.*](https://csrc.nist.gov/glossary/term/asset) 
