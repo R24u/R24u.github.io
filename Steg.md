@@ -1,3 +1,3 @@
-## Christmas
+## Christmas Kub
 
-![คำอธิบายรูป](./img/2027XMASCard.png)
+![คำอธิบายรูป](./img/THANANAN_XMasCard.png)
