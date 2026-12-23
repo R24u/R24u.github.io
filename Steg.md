@@ -1,3 +1,3 @@
 ## Christmas
 
-![คำอธิบายรูป](./image/2027XMASCard.png)
+![คำอธิบายรูป](./img/2027XMASCard.png)
